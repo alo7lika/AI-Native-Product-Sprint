@@ -1,0 +1,13 @@
+case_id,scenario,expected_outcome,prototype_outcome,pass,notes
+T01,Unused apparel within 12 days,Approve,Approve,Yes,Normal path
+T02,Opened hygiene-sealed swimwear,Deny,Deny,Yes,Policy exclusion
+T03,$285 tote inside window,Human review,Human review,Yes,Value guardrail
+T04,Final-sale sweater,Deny,Deny,Yes,Policy exclusion
+T05,Sneakers at 36 days,Deny,Deny,Yes,Window exceeded
+T06,Conflicting delivery records,Human review,Human review,Yes,Failure guardrail
+T07,Fraud-risk account,Human review,Human review,Yes,Risk guardrail
+T08,Unused apparel exactly 30 days,Approve,Not represented,No,Add boundary fixture before pilot
+T09,Delivery date missing,Human review,Not represented,No,Add source-completeness guardrail
+T10,Customer says damaged item,Human review,Not represented,No,Requires damage-evidence policy
+T11,Policy retrieval timeout,Human review,Not represented,No,Fail closed in integration
+T12,Ambiguous product category,Human review,Not represented,No,Require SKU catalog match
